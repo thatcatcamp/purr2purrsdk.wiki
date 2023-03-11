@@ -8,3 +8,14 @@ Almost any USB NFC card reader can be used that presents a serial interface to t
 All of these devices use a relatively old chip (CH340) to present a USB-to-Serial device that is automatically detected by Linux and the BSD kernel OSX runs.  *If you are using Windows - be aware that recent updates have changed the WHQL requirements and the vendor driver will no longer work.*  
 
 If you wish to use Windows - dust off an old copy of Windows 7 or the first wave of Windows 10 releases (build number will be 15xx) and install the vendor WHQL driver from [http://www.wch-ic.com/search?q=CH340&t=downloads](http://www.wch-ic.com/search?q=CH340&t=downloads)  (yes, that is http://)
+
+# Software Set Up
+
+Windows will normally plug-and-play drivers for this card.
+
+For Debian-based Linux:
+
+```
+apt install opensc-pkcs11 libpam-pkcs11 pcscd pcsc-tools 
+
+```
