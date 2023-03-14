@@ -16,6 +16,16 @@ Windows will normally plug-and-play drivers for this card.
 For Debian-based Linux:
 
 ```
-apt install opensc-pkcs11 libpam-pkcs11 pcscd pcsc-tools 
+apt-get install libusb-dev build-essential pcsc-tools python3 python3-pip swig flex libpcsclite-dev libusb-1.0-0-dev libusb-1.0-doc
+# opensc-pkcs11 libpcsclite-dev
+git clone --recursive https://salsa.debian.org/rousseau/CCID.git
+cd CCID
+./bootstrap
+./configure
+make
+
+apt install build-essential  libpam-pkcs11 pcscd pcsc-tools python3 python3-pip swig libpcsclite-dev
+
+
 
 ```
